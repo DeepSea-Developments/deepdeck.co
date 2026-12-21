@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-3 -20 685 146" role="img" aria-label="DeepDeck" fill-rule="evenodd" fill="#FFFFFF" color="#FFFFFF">
+<title>DeepDeck</title>
+<path d="M0 0H30A50 50 0 0 1 30 100H0ZM17 17V83H30A33 33 0 0 0 30 17Z"/><g transform="translate(89 0)"><path d="M78.9 67H17A24 24 0 0 0 59 74L75 80A40 40 0 1 1 78.9 67ZM17.5 53H62.5A24 24 0 0 0 17.5 53Z"/></g><g transform="translate(178 0)"><path d="M78.9 67H17A24 24 0 0 0 59 74L75 80A40 40 0 1 1 78.9 67ZM17.5 53H62.5A24 24 0 0 0 17.5 53Z"/></g><g transform="translate(269 0)"><path d="M0 20H16V28.5A40 40 0 1 1 16 92.5V120H0ZM16 60.5A24 24 0 1 0 64 60.5A24 24 0 1 0 16 60.5Z"/></g><g transform="translate(361 0)"><path fill="#FF7849" d="M4 91Q11 108 30 108H81Q104 108 111 86L127 34Q131 42 127 55L115 97Q108 122 82 122H32Q10 122 4 91Z"/><path d="M44 6H105Q131 6 123 32L106 85Q101 102 82 102H21Q-5 102 3 76L20 23Q25 6 44 6ZM44 20Q36 20 33 29L17 79Q14 88 23 88H81Q90 88 93 79L109 29Q112 20 103 20Z"/><path fill="none" stroke="currentColor" stroke-width="13" stroke-linejoin="round" stroke-linecap="round" d="M97 -10L69 72M80 38C57 36 36 68 45 71Q57 75 73 64"/></g><g transform="translate(12 0)"><g fill="none" stroke="currentColor" stroke-width="13" stroke-linecap="round" stroke-linejoin="round">
+<path d="M493 71C523 67 548 52 543 40C538 28 507 43 496 66C479 103 521 100 555 72"/>
+<path d="M598 37C587 33 560 53 553 76C548 100 581 95 612 72"/>
+<path d="M646 2Q625 45 605 100M655 40Q634 54 616 67Q628 85 660 94"/>
+</g></g>
+</svg>

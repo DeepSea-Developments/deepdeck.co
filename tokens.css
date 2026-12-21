@@ -1,0 +1,34 @@
+/* DeepDeck identity 0.3. Keep fonts/LICENSE.txt alongside the supplied WOFF2. */
+@font-face {
+  font-family: "Space Grotesk";
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+  src: url("./fonts/space-grotesk-latin-wght-normal.woff2") format("woff2");
+}
+:root {
+  --dd-ink: #10283B;
+  --dd-blue: #3C6A9D;
+  --dd-ember: #FF7849;
+  --dd-mist: #EAF1F7;
+  --dd-paper: #FFFFFF;
+  --dd-sans: "Space Grotesk", system-ui, sans-serif;
+  --dd-mono: ui-monospace, monospace;
+  --dd-primary: var(--dd-blue);
+  --dd-secondary: var(--dd-ink);
+  --dd-accent: var(--dd-ember);
+  --dd-text: var(--dd-ink);
+  --dd-background: var(--dd-paper);
+  --dd-link: var(--dd-blue);
+  --dd-action: var(--dd-blue);
+  --dd-on-action: var(--dd-paper);
+  --dd-unit: 4px;
+  --dd-radius: 8px;
+}
+[data-dd-theme="dark"] {
+  --dd-text: var(--dd-paper);
+  --dd-background: var(--dd-ink);
+  --dd-link: var(--dd-ember);
+  --dd-action: var(--dd-ember);
+  --dd-on-action: var(--dd-ink);
+}
