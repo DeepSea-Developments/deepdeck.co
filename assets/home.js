@@ -60,3 +60,16 @@ function setLayer(n){
 }
 tabs.forEach((tab,i)=>{tab.onclick=()=>setLayer(i);});
 setLayer(0);
+
+// Keep every project available when scripts are disabled.
+const filters = document.querySelector('.project-filters');
+const buttons = filters.querySelectorAll('button');
+function showProjects(active) {
+  select(buttons, active);
+  for (const button of buttons) {
+    document.getElementById(button.getAttribute('aria-controls')).hidden = button !== active;
+  }
+}
+for (const button of buttons) button.onclick = () => showProjects(button);
+showProjects(buttons[0]);
+filters.hidden = false;

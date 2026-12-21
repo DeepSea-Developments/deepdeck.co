@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 228" fill="none">
+  <defs>
+    <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="1.4" fill="#a4c7e6"/></pattern>
+    <g id="button" stroke-width="3.5"><circle r="21" fill="#597795"/><circle cy="-3" r="18.5" fill="currentColor"/><path d="M-11-6q2-8 10-8" stroke="white" opacity=".8"/></g>
+  </defs>
+  <path fill="#193953" d="M0 0h400v228H0z"/>
+  <circle cx="200" cy="118" r="133" fill="#315a7e"/>
+  <path fill="url(#dots)" d="M0 0h135L0 135zm400 228H265l135-135z" opacity=".5"/>
+  <g stroke="#10283b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" transform="rotate(-7 200 114)">
+    <rect x="121" y="41" width="168" height="163" rx="20" fill="#10283b" opacity=".45" stroke="none"/>
+    <rect x="115" y="31" width="168" height="165" rx="18" fill="#6287ac"/>
+    <rect x="115" y="23" width="168" height="161" rx="18" fill="#d8ecfb"/>
+    <use href="#button" color="#ff8459" x="149" y="57"/>
+    <use href="#button" color="#ff8459" x="199" y="57"/>
+    <use href="#button" color="#ff8459" x="249" y="57"/>
+    <use href="#button" color="#ffda79" x="149" y="105"/>
+    <use href="#button" color="#ffda79" x="199" y="105"/>
+    <use href="#button" color="#ffda79" x="249" y="105"/>
+    <use href="#button" color="#6bcecc" x="149" y="153"/>
+    <use href="#button" color="#6bcecc" x="199" y="153"/>
+    <use href="#button" color="#6bcecc" x="249" y="153"/>
+    <path d="M78 60v28M64 74h28m217 70h21m-10-11v22" stroke="#ffbb80"/>
+    <path d="M304 50h8V40h10v10h8v9h-8v9h-10v-9h-8zM62 142h8v-8h8v8h8v8h-8v8h-8v-8h-8z" fill="#99bfe3" stroke="none"/>
+  </g>
+</svg>

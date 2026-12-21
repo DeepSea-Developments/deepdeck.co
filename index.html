@@ -117,7 +117,12 @@
 <h2 id="community-heading">Built by the community<span>.</span></h2>
 <a class="textlink" href="en/Resources/community/">All community projects <svg aria-hidden="true"><use href="#arrow"/></svg></a>
 </div>
-<div class="projects">
+<div class="project-filters" role="group" aria-label="Filter community projects" hidden>
+<button type="button" aria-pressed="true" aria-controls="featured-projects">Featured</button>
+<button type="button" aria-pressed="false" aria-controls="hardware-projects">Hardware</button>
+<button type="button" aria-pressed="false" aria-controls="software-projects">Software</button>
+</div>
+<div class="projects" id="featured-projects">
 <a class="project" href="https://github.com/hotfluxapplicator/deepdeck-ultra">
 <img src="assets/community/brew.svg" width="400" height="228" alt="" loading="lazy">
 <h3>DeepDeck Ultra <svg aria-hidden="true"><use href="#external"/></svg></h3>
@@ -135,6 +140,46 @@
 <h3>agent-deck <svg aria-hidden="true"><use href="#external"/></svg></h3>
 <span>by edrethardo</span>
 <p>Track Claude Code sessions on the keys. Yellow means work is underway. Red means a session needs you.</p>
+</a>
+</div>
+<div class="projects" id="hardware-projects">
+<a class="project" href="en/Resources/3d-prints/">
+<img src="assets/community/prints.svg" width="400" height="228" alt="" loading="lazy">
+<h3>3D-printed parts <svg aria-hidden="true"><use href="#arrow"/></svg></h3>
+<span>by null_ptr, mrmcwethy and arvidbjorkstrom</span>
+<p>Raise your deck, print an enclosure or give the display and gesture sensor a dedicated mount.</p>
+</a>
+<a class="project" href="https://github.com/dbozec/macropad">
+<img src="assets/community/board.svg" width="400" height="228" alt="" loading="lazy">
+<h3>Wireless macropad <svg aria-hidden="true"><use href="#external"/></svg></h3>
+<span>by dbozec</span>
+<p>See how a custom circuit board brings DeepDeck firmware to a 16-key layout with a single knob.</p>
+</a>
+<a class="project" href="https://github.com/suapapa/ArcadeDeck">
+<img src="assets/community/arcade.svg" width="400" height="228" alt="" loading="lazy">
+<h3>ArcadeDeck <svg aria-hidden="true"><use href="#external"/></svg></h3>
+<span>by suapapa</span>
+<p>Explore a compact 3 × 3 keypad with editable OpenSCAD designs for the display mount, knob and supports.</p>
+</a>
+</div>
+<div class="projects" id="software-projects">
+<a class="project" href="https://gist.github.com/dgalli1/39a3c2fd3a4059e869a49f114a3684c8">
+<img src="assets/community/automation.svg" width="400" height="228" alt="" loading="lazy">
+<h3>ESPHome <svg aria-hidden="true"><use href="#external"/></svg></h3>
+<span>by dgalli1</span>
+<p>Send key and knob presses to Home Assistant and use the status lights for feedback.</p>
+</a>
+<a class="project" href="https://github.com/YesidAlmanzaGamba/DeepDeck_Ahuyama">
+<img src="assets/community/desktop.svg" width="400" height="228" alt="" loading="lazy">
+<h3>Command Center <svg aria-hidden="true"><use href="#external"/></svg></h3>
+<span>by YesidAlmanzaGamba</span>
+<p>Explore a desktop editor and companion firmware for setting up keys, sequences and lighting.</p>
+</a>
+<a class="project" href="https://github.com/slambert/DeepDeck.Ahuyama.fw">
+<img src="assets/community/function.svg" width="400" height="228" alt="" loading="lazy">
+<h3>Extra function keys <svg aria-hidden="true"><use href="#external"/></svg></h3>
+<span>by slambert</span>
+<p>Map shortcuts to F13 through F24 and set a screensaver timer for the OLED display.</p>
 </a>
 </div>
 </section>
