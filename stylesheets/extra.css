@@ -94,13 +94,13 @@ body[data-md-color-scheme="slate"] { --md-typeset-a-color: #a7d2ff; --md-accent-
 .md-typeset .dd-entry p:has(> em:only-child) { margin-top:.25rem; }
 .md-typeset .dd-entry em { font-style:normal; font-size:.7rem; font-weight:600; color:var(--md-typeset-a-color); overflow-wrap:anywhere; }
 .md-typeset .dd-photos { grid-template-columns:minmax(0,16fr) minmax(0,9fr); }
-.md-typeset .dd-photos .dd-zoom { background:var(--dd-mist); box-shadow:0 .35rem .9rem #10283b18; }
-.md-typeset .dd-photos .dd-zoom::after {
+.md-typeset .dd-gallery .dd-zoom { background:var(--dd-mist); box-shadow:0 .35rem .9rem #10283b18; }
+.md-typeset .dd-gallery .dd-zoom::after {
   content:"+"; position:absolute; right:.55rem; bottom:.55rem; display:grid; place-items:center;
   width:1.55rem; height:1.55rem; border-radius:50%; background:#10283bdd; color:white;
   font-size:1.15rem; line-height:1; border:1px solid #ffffff91;
 }
-.md-typeset .dd-photos .dd-zoom:is(:hover,:focus-visible)::after { background:var(--dd-blue); }
+.md-typeset .dd-gallery .dd-zoom:is(:hover,:focus-visible)::after { background:var(--dd-blue); }
 .md-typeset .dd-parts { grid-template-columns:repeat(2,minmax(0,1fr)); }
 .md-typeset :is(.dd-photos,.dd-parts) .dd-entry p:last-child { margin-top:auto; padding-top:.7rem; font-weight:600; }
 @media(min-width:38.01em) and (max-width:50em) {
