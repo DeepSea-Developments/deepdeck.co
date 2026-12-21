@@ -319,6 +319,8 @@
       
         
       
+        
+      
     
     
     
@@ -994,6 +996,8 @@
       
         
       
+        
+      
     
     
     
@@ -1043,6 +1047,33 @@
             </label>
             <ul class="md-nav__list" data-md-scrollfix>
               
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../Resources/community/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Community projects
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
                 
               
                 
@@ -1388,10 +1419,10 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#phoenix-rc2-build" class="md-nav__link">
+  <a href="#build-the-embedded-editor" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Phoenix RC2 build
+        Build the embedded editor
       </span>
     </span>
   </a>
@@ -1815,10 +1846,10 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#phoenix-rc2-build" class="md-nav__link">
+  <a href="#build-the-embedded-editor" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Phoenix RC2 build
+        Build the embedded editor
       </span>
     </span>
   </a>
@@ -1989,8 +2020,8 @@
 <p>The original board connects USB through a CP210x serial adapter. Normal keyboard input uses Bluetooth. Storage layouts vary across boards, so check the <a href="../../../QuickStartGuide/qsg-firmware-update/">firmware compatibility guide</a> before considering a write.</p>
 <h2 id="what-is-esp-idf">What is ESP-IDF?</h2>
 <p>ESP-IDF is Espressif’s development framework. The project’s configuration, locked dependencies and partition table are part of the build. Match the framework to your checkout.</p>
-<h3 id="phoenix-rc2-build">Phoenix RC2 build</h3>
-<p>With the internal RC2 source, use ESP-IDF 5.1.1 and Node.js 24. Start in an activated ESP-IDF environment at the firmware repository root.</p>
+<h3 id="build-the-embedded-editor">Build the embedded editor</h3>
+<p>If your checkout contains <code>web-ahuyama</code>, check its README for the required Node.js and ESP-IDF versions. Start in an activated ESP-IDF environment at the firmware repository root.</p>
 <div class="language-sh highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="nb">cd</span><span class="w"> </span>web-ahuyama
 </span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>npm<span class="w"> </span>ci
 </span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>npm<span class="w"> </span>run<span class="w"> </span>check
@@ -2000,14 +2031,14 @@
 </span></code></pre></div>
 <p>The editor build packages a single compressed page. ESP-IDF embeds it in the application. Rebuild the editor before rebuilding firmware after a UI or version change. These commands compile locally and leave hardware untouched.</p>
 <h2 id="what-about-arduino">What about Arduino?</h2>
-<p>The Phoenix application uses ESP-IDF. For a hardware experiment, keep your test project separate from the firmware checkout and preserve the board’s current profile and storage layout.</p>
+<p>The firmware uses ESP-IDF. For a hardware experiment, keep your test project separate from the firmware checkout and preserve the board’s current profile and storage layout.</p>
 <h2 id="esp32-has-an-os-freertos">FreeRTOS on the ESP32</h2>
 <p>ESP-IDF uses FreeRTOS to schedule work. When testing a change, check that pressing and releasing keys still works during other activity, such as an editor save or a lighting effect.</p>
 <h2 id="what-will-you-see-in-the-firmware-section">Where to go next</h2>
 <ul>
 <li><a href="../repository/">Understand the repository</a> and <a href="../vscode-setup/">set up VS Code</a>.</li>
 <li><a href="../fw_contribute/">Report issues or contribute</a>.</li>
-<li><a href="../../opensource/">Compare the original editor, Phoenix, Manager and Academy</a>.</li>
+<li><a href="../../opensource/">Compare the browser editors, Manager and Academy</a>.</li>
 </ul>
 
 

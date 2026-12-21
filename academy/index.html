@@ -9,7 +9,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Practice five DeepDeck controls in the simulator, then recreate a shortcut on a Phoenix deck.">
+        <meta name="description" content="Practice five DeepDeck controls in the simulator, then recreate a shortcut on your deck.">
       
       
         <meta name="author" content="DeepSea Developments">
@@ -315,6 +315,8 @@
       
         
           
+        
+      
         
       
         
@@ -1096,6 +1098,8 @@
       
         
       
+        
+      
     
     
     
@@ -1145,6 +1149,33 @@
             </label>
             <ul class="md-nav__list" data-md-scrollfix>
               
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../en/Resources/community/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Community projects
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
                 
               
                 
@@ -1830,7 +1861,7 @@
 
 <h1 id="deepdeck-academy">DeepDeck Academy</h1>
 <p>Academy is a separate practice app. You can finish all five lessons with a mouse or keyboard. The lessons run in simulated apps, so you can experiment without changing a real layout or sending a message. No account or board required.</p>
-<p><strong>Have the Academy preview?</strong> Open it and choose <strong>Office DJ</strong>. If you have the project files, <a href="#run-locally">run the simulator locally</a>. This guide covers the preview. There’s no public Academy download here.</p>
+<p>Open Academy and choose <strong>Office DJ</strong>. If you have the project files, you can also <a href="#run-locally">run the simulator locally</a>.</p>
 <h2 id="office-dj">Office DJ</h2>
 <p>Turn a work keypad into music controls, then bring your number pad back.</p>
 <p><img alt="Office DJ practice screen with the simulated DeepDeck and music player" src="office-dj.png" /></p>
@@ -1840,7 +1871,7 @@
 <li>Press your new key. The record should spin. Try adjusting the volume.</li>
 <li>Press <strong>Layer</strong> again. Your number pad should be back.</li>
 </ol>
-<p>To use the same idea on your board, <a href="../en/QuickStartGuide/layer-setup/">create a Music layer in the Phoenix editor</a>. You’ll need to make the assignments yourself.</p>
+<p>To use the same idea on your board, <a href="../en/QuickStartGuide/layer-setup/">create a Music layer in the editor</a>. You’ll need to make the assignments yourself.</p>
 <h2 id="lessons">All five lessons</h2>
 <p>Open the lesson picker with <code>#lessons</code> at the end of the Academy app address. Each lesson has its own shortcut in the table.</p>
 <table>
@@ -1889,7 +1920,7 @@
 </span></code></pre></div>
 <p>Open the local URL printed in the terminal. Keep the terminal running while you practice.</p>
 <h2 id="practice-with-a-training-board">Practice with a training board</h2>
-<p><strong>Only for testers with a dedicated Academy firmware build.</strong> Standard Phoenix RC2 and the original firmware don’t support this mode. To practice on those boards, use the simulator above and leave your firmware in place.</p>
+<p><strong>USB practice requires a dedicated Academy training board.</strong> If you have a regular DeepDeck, use the simulator above and leave your firmware in place.</p>
 <p>Close serial monitors. In the Academy project folder, use Node.js 24 and replace <code>COM10</code> with the deck’s CP210x port.</p>
 <div class="language-sh highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>npm<span class="w"> </span>ci
 </span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>npm<span class="w"> </span>run<span class="w"> </span>build

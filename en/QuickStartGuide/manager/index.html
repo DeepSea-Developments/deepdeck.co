@@ -9,7 +9,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Use the Windows preview of DeepDeck Manager with an Ahuyama running Phoenix RC2.">
+        <meta name="description" content="Connect DeepDeck Manager on Windows to your deck over Wi-Fi and save local backups.">
       
       
         <meta name="author" content="DeepSea Developments">
@@ -315,6 +315,8 @@
       
         
           
+        
+      
         
       
         
@@ -1090,6 +1092,8 @@
       
         
       
+        
+      
     
     
     
@@ -1139,6 +1143,33 @@
             </label>
             <ul class="md-nav__list" data-md-scrollfix>
               
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Resources/community/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Community projects
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
                 
               
                 
@@ -1877,10 +1908,10 @@
 
 
 <h1 id="deepdeck-manager">DeepDeck Manager</h1>
-<p><strong>Windows x64 preview · 0.1.1</strong> · Manager gives you the Phoenix editor and automatic local backups in a desktop app. The current packages are unsigned internal test builds. If you don’t have one, use the <a href="../wifi-setup/">built-in browser editor</a>.</p>
+<p>DeepDeck Manager brings the editor and automatic local backups to Windows x64. If you don’t have the app, use the <a href="../wifi-setup/">built-in browser editor</a>.</p>
 <h2 id="connect-over-wi-fi">Connect over Wi-Fi</h2>
 <ol>
-<li>Connect your PC and RC2 board to the same trusted network. The connection uses local HTTP.</li>
+<li>Connect your PC and DeepDeck to the same trusted network. The connection uses local HTTP.</li>
 <li>Open Manager. If you received a portable package, extract the entire ZIP and keep the <strong>runtime</strong> folder beside <strong>deepdeck-manager.exe</strong>. Both Windows builds require the Microsoft Edge WebView2 Runtime.</li>
 <li>On the deck, hold both knobs and choose <strong>Device → Device info</strong>. Turn to <strong>Wi-Fi 2/3</strong>.</li>
 <li>In Manager choose <strong>Wi-Fi</strong>, enter the numeric IP shown on the deck and select <strong>Continue</strong>.</li>
@@ -1929,7 +1960,7 @@
 <li>These encrypted backups belong to the Windows account that created them. Keep a separate <a href="../backups/">private profile export</a> before changing computers.</li>
 </ul>
 <h2 id="what-usb-update-does">What USB update does</h2>
-<p><strong>USB update</strong> is a separate, restricted firmware test. Wi-Fi handles normal editing. The updater checks the exact installed application and board layout against a list of tested configurations. <a href="../qsg-firmware-update/#manager-usb">Check eligibility and recovery limits</a> before connecting a board for an update.</p>
+<p>Use Wi-Fi for everyday editing. If you see <strong>USB update</strong>, <a href="../qsg-firmware-update/#manager-usb">check eligibility and recovery limits</a> before connecting a board for an update.</p>
 
 
 

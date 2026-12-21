@@ -321,6 +321,8 @@
       
         
       
+        
+      
     
     
     
@@ -1146,6 +1148,8 @@
       
         
       
+        
+      
     
     
     
@@ -1195,6 +1199,33 @@
             </label>
             <ul class="md-nav__list" data-md-scrollfix>
               
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../Resources/community/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Community projects
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
                 
               
                 
@@ -2000,12 +2031,12 @@
 </thead>
 <tbody>
 <tr>
-<td>Original Ahuyama, 0.5.x or 0.6.x</td>
+<td>AP_MODE or a version number in the menu title</td>
 <td><a href="../classic/">Set up the original firmware</a>. Check the public release notes before considering an update.</td>
 </tr>
 <tr>
-<td>Phoenix 0.7.0-rc2</td>
-<td>You’re on an internal preview. Use the <a href="../wifi-setup/">Phoenix editor</a>. Keep the supplied firmware installed.</td>
+<td>Device → Device info</td>
+<td>Use the <a href="../wifi-setup/">built-in editor</a>. You can change your layout without installing firmware.</td>
 </tr>
 <tr>
 <td>Academy / HID OFF</td>
@@ -2018,24 +2049,24 @@
 </tbody>
 </table>
 <h2 id="check-firmware-update">Check your version</h2>
-<p>Hold both knobs. On Phoenix, choose <strong>Device → Device info</strong> and turn to <strong>System 3/3</strong>. On original releases, check the settings menu title. Record the exact version and board revision before comparing them with the <a href="https://github.com/DeepSea-Developments/DeepDeck.Ahuyama.fw/releases">public firmware releases</a>.</p>
+<p>Hold both knobs. If available, choose <strong>Device → Device info</strong> and turn to <strong>System 3/3</strong>. On original releases, check the settings menu title. Record the exact version and board revision before comparing them with the <a href="https://github.com/DeepSea-Developments/DeepDeck.Ahuyama.fw/releases">public firmware releases</a>.</p>
 <h2 id="complete-version">Before a public firmware update</h2>
 <ol>
 <li>Check the target release notes for your board and starting version. A newer version number alone doesn’t establish compatibility.</li>
-<li>Record the current layout and macros privately. On Phoenix, <a href="../backups/">download a profile</a> and save any custom startup artwork separately.</li>
+<li>Record the current layout and macros privately. If your editor offers <strong>Profile backup</strong>, <a href="../backups/">download a profile</a> and save any custom startup artwork separately.</li>
 <li>For a supported original release, follow its installation instructions and the <a href="../../opensource/installer/installer/">classic installer guide</a>. Keep USB power connected throughout. Check the version and layout before testing a key.</li>
 </ol>
 <h3 id="programming-for-the-first-time">First installation</h3>
-<p>A blank board needs a complete image and a procedure for its storage layout. Phoenix RC2 is an application image for provisioned test boards. It cannot initialize a blank board. Avoid <strong>Erase</strong> and <strong>Erase and Program</strong> unless the specific recovery procedure requires them.</p>
+<p>A blank board needs a complete image and a procedure for its storage layout. An application image alone cannot initialize a blank board. Avoid <strong>Erase</strong> and <strong>Erase and Program</strong> unless the specific recovery procedure requires them.</p>
 <h2 id="manager-usb">Manager USB update</h2>
-<p><strong>For internal testing on provisioned boards only.</strong> The <a href="../manager/">Windows Manager preview</a> uses Wi-Fi for everyday editing. Its separate USB tool checks the adapter, chip, flash layout, boot selection, settings and exact installed application. A listing under <strong>Advanced settings</strong> doesn’t establish that a release can be installed.</p>
-<p>The tool can restart boards during detection. An approved update verifies an encrypted copy of flash, writes the active application and checks readback and startup. It preserves the existing partition layout. Keep power connected and Manager open until startup is confirmed.</p>
-<p>An interruption can leave the deck unable to boot. The preview has no automatic rollback or full-image restore screen. Physical recovery testing is still pending. Use only a designated test unit with an established recovery procedure. A <code>.ddp</code> profile cannot restore firmware.</p>
+<p>Use Wi-Fi for everyday changes in <a href="../manager/">DeepDeck Manager</a>. USB updates are restricted to designated test boards with a verified recovery procedure. Seeing a release under <strong>Advanced settings</strong> doesn’t mean it can be installed on your deck.</p>
+<p>Device detection can restart a connected board. Keep power connected and Manager open until startup is confirmed.</p>
+<p>An interrupted update can leave the board unable to boot. Manager has no automatic rollback or full-image restore screen. A <code>.ddp</code> profile cannot restore firmware.</p>
 <h2 id="troubleshooting-and-additional-information">Troubleshooting</h2>
 <h3 id="usb-drivers">USB detection</h3>
 <p>Use a data-capable cable, close other serial tools and check for a CP210x port. If your system needs a driver, use <a href="https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers">Silicon Labs’ CP210x driver page</a>. If a check fails, record the message. Leave the board’s storage intact.</p>
 <h3 id="linux-and-mac-users">Linux and macOS</h3>
-<p>For Phoenix configuration use the <a href="../wifi-setup/">browser editor</a>. Manager’s packaged preview is Windows x64 only. For an original release, check the listed tools and platforms before proceeding. If you can’t confirm a supported path, <a href="../../Resources/support/">ask for help</a>.</p>
+<p>Use the <a href="../wifi-setup/">browser editor</a> to configure the deck. The desktop app runs on Windows x64. Check the listed platforms for your chosen firmware release or <a href="../../Resources/support/">ask for help</a>.</p>
 
 
 

@@ -319,6 +319,8 @@
       
         
       
+        
+      
     
     
     
@@ -994,6 +996,8 @@
       
         
       
+        
+      
     
     
     
@@ -1043,6 +1047,33 @@
             </label>
             <ul class="md-nav__list" data-md-scrollfix>
               
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../Resources/community/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Community projects
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
                 
               
                 
@@ -1953,11 +1984,11 @@
 <h2 id="2-install-usb-drivers">2. Check USB access</h2>
 <p>Compiling needs no board. For a later hardware test on an Ahuyama, use a data cable and check for the CP210x port. See <a href="../../../QuickStartGuide/qsg-firmware-update/#usb-drivers">USB detection</a> if it’s missing. A connected serial monitor can block other tools from using that port.</p>
 <h2 id="3-install-esp-idf-plugin">3. Configure ESP-IDF</h2>
-<p>Install <a href="https://github.com/espressif/vscode-esp-idf-extension">Espressif’s VS Code extension</a>. Select the framework version specified by your firmware checkout. Phoenix 0.7.0-rc2 uses ESP-IDF 5.1.1 and Node.js 24 for its editor. Original release requirements can differ.</p>
+<p>Install <a href="https://github.com/espressif/vscode-esp-idf-extension">Espressif’s VS Code extension</a>. Select the framework version specified by your firmware checkout. Check the editor README for its Node.js requirements.</p>
 <h2 id="4-clone-repository">4. Choose a checkout</h2>
-<p>For public releases, clone the <a href="https://github.com/DeepSea-Developments/DeepDeck.Ahuyama.fw">Ahuyama firmware repository</a> and select the tag you’re investigating. For an internal preview, use the matching source provided for that build. Open the folder containing the firmware project’s top-level <code>CMakeLists.txt</code>.</p>
+<p>For public releases, clone the <a href="https://github.com/DeepSea-Developments/DeepDeck.Ahuyama.fw">Ahuyama firmware repository</a> and select the tag you’re investigating. Open the folder containing the firmware project’s top-level <code>CMakeLists.txt</code>.</p>
 <h2 id="5-program-deepdeck">5. Build the application</h2>
-<p>In an ESP-IDF terminal, check <code>idf.py --version</code>. Follow the checked-out build instructions. For Phoenix, <a href="../firmware/#phoenix-rc2-build">build the editor before compiling the application</a>. Preserve the supplied configuration and partition table.</p>
+<p>In an ESP-IDF terminal, check <code>idf.py --version</code>. Follow the checked-out build instructions. If the project contains <code>web-ahuyama</code>, <a href="../firmware/#build-the-embedded-editor">build the editor before compiling the application</a>. Preserve the supplied configuration and partition table.</p>
 <p>A successful build says nothing about the target board’s storage layout. <a href="../../../QuickStartGuide/qsg-firmware-update/">Verify compatibility and recovery</a> before considering any hardware test.</p>
 <h2 id="6-ready-to-go">6. Verify your change</h2>
 <p>Run the tests supplied with the checkout. Record the revision, tool versions and test results. If you changed the editor, check the corresponding Manager workflow as well. See <a href="../fw_contribute/">contribution guidelines</a>.</p>
