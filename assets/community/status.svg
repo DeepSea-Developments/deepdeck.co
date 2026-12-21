@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 228" fill="none">
+  <defs>
+    <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="1.35" fill="#a4c7e6"/></pattern>
+    <g id="key">
+      <rect x="3" y="10" width="52" height="53" rx="11" fill="#10283b" stroke="none" opacity=".32"/>
+      <rect y="6" width="52" height="48" rx="11" fill="currentColor"/>
+      <rect y="6" width="52" height="48" rx="11" fill="#10283b" opacity=".32"/>
+      <rect width="52" height="43" rx="11" fill="currentColor"/>
+      <path d="M10 10q1-2 5-2h21" stroke="white" stroke-width="4" opacity=".6"/>
+    </g>
+  </defs>
+  <path fill="#193953" d="M0 0h400v228H0z"/>
+  <circle cx="200" cy="124" r="135" fill="#315a7e"/>
+  <path fill="url(#dots)" d="M0 0h135L0 135zm400 228H265l135-135z" opacity=".56"/>
+  <g transform="rotate(-7 200 114)" stroke="#0b2437" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="109" y="39" width="185" height="123" rx="16" fill="#10283b"/>
+    <rect x="105" y="31" width="185" height="123" rx="16" fill="#081c2b"/>
+    <path d="M105 59V47q0-16 16-16h153q16 0 16 16v12z" fill="#deedf8"/>
+    <path d="M122 45h.1m12 0h.1m12 0h.1" stroke-width="6"/>
+    <path d="m129 81 11 9-11 9m22 0h14" stroke="#ff9269" stroke-width="5"/>
+    <path d="M186 81h49m-49 15h70m-70 15h24" stroke="#72d9b7" stroke-width="5"/>
+    <path d="M69 78v18M60 87h18m235 21h19m-10-10v20" stroke="#a6ceef"/>
+    <use href="#key" x="82" y="132" color="#75e1bb"/>
+    <use href="#key" x="144" y="132" color="#ffdb74"/>
+    <use href="#key" x="206" y="132" color="#ff6559"/>
+    <use href="#key" x="268" y="132" color="#83beff"/>
+    <path d="m100 155 6 6 11-13m46 7h.1m7 0h.1m7 0h.1m55-8v9m0 6h.1m57-15-7 8 7 7m9-15 7 8-7 7"/>
+    <path d="M303 47l11-13m-5 26 19-5m-18 19 13 5" stroke="#ff9165" stroke-width="5"/>
+  </g>
+</svg>

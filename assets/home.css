@@ -82,6 +82,18 @@ h2{font-size:clamp(48px,5vw,76px);line-height:1.02;margin:20px 0 24px}
 output{display:block;text-align:center;margin-top:32px;font-weight:600;font-size:16px}
 .hardware{background:#f3f7fb}
 .hardware img{width:96%}
+.makers{padding-block:clamp(54px,6vw,96px);border-bottom:1px solid #dce6ef}
+.makers-head{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-bottom:36px}
+.makers h2{font-size:clamp(42px,4.55vw,68px);margin:0;text-wrap:balance}
+.makers .textlink{margin:0;flex:none}
+.projects{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,2.4vw,36px)}
+.project{border-radius:16px;display:block}
+.project img{width:100%;display:block;height:auto;border-radius:16px}
+.project h3{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:clamp(21px,1.97vw,29px);letter-spacing:-.05em;line-height:1.18;margin:22px 0 4px}
+.project h3 svg{flex:none;color:var(--dd-blue)}
+.project span{font-size:15px;font-weight:600;color:var(--dd-blue)}
+.project p{color:#3d5669;line-height:1.52;margin-top:12px;text-wrap:pretty}
+.project:hover h3,.project:focus-visible h3{text-decoration:underline;text-decoration-color:var(--dd-ember);text-underline-offset:5px}
 .press{justify-content:space-between;padding-block:48px;gap:20px;flex-wrap:wrap}
 .press a{font-size:clamp(18px,1.7vw,26px);font-weight:700;letter-spacing:-.05em}
 .base{display:grid;grid-template-columns:2fr repeat(3,1fr);padding:66px 0;gap:20px}
@@ -110,6 +122,14 @@ nav{gap:20px;font-size:15px}
 .base{grid-template-columns:1.6fr 1fr 1fr 1fr}
 }
 @media(max-width:890px){
+.makers-head{display:contents}
+.makers{display:grid;gap:30px}
+.makers .textlink{grid-row:3}
+.projects{grid-template-columns:1fr;gap:34px}
+.project{display:grid;grid-template-columns:39% 1fr;column-gap:24px;align-content:center}
+.project img{grid-row:1/4;align-self:center}
+.project h3{margin-top:0;align-self:end}
+.project p{margin-top:6px;font-size:16px}
 .wrap{width:89%}
 .bar{height:72px}
 .logo img{width:155px}
@@ -130,6 +150,10 @@ h1{font-size:clamp(54px,12vw,82px);margin:18px 0}
 .hardware img{width:min(100%,440px);margin:auto}
 .press{justify-content:start;gap:16px 28px;padding-block:36px}
 .press strong{width:100%}
+}
+@media(max-width:640px){
+.project{display:block}
+.project h3{margin-top:17px;font-size:24px}
 }
 @media(max-width:540px){
 .over{font-size:11px}
