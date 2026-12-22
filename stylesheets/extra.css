@@ -39,6 +39,18 @@ body { font-family: var(--dd-sans); }
 .md-typeset h2 { margin-top: 1.6em; }
 .md-typeset p, .md-typeset li { line-height: 1.65; }
 .md-typeset img { max-width:100%; height:auto; }
+.md-typeset .dd-welcome {
+  display:grid; grid-template-columns: minmax(0,1fr) 30%; align-items:center;
+  gap:1rem; padding:1rem 1.2rem; border-radius:.7rem;
+  background:linear-gradient(115deg,#86a5c710,#86a5c734);
+}
+.md-typeset .dd-welcome p { margin:0; }
+.md-typeset .dd-welcome p + p { margin-top:.7rem; color:var(--md-typeset-a-color); }
+.md-typeset .dd-welcome img { display:block; filter:drop-shadow(0 .4rem .45rem #10283b35); }
+@media (max-width: 32rem) {
+  .md-typeset .dd-welcome { display:flex; flex-direction:column-reverse; gap:.65rem; padding:.9rem; }
+  .md-typeset .dd-welcome > p { width:5rem; margin:0; }
+}
 .md-typeset .dd-steps {
   display:grid; grid-template-columns:repeat(2,minmax(0,1fr));
   gap:1.1rem; margin:1.2rem 0;
