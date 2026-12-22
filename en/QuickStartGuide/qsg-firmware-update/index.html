@@ -2117,9 +2117,10 @@
 
 <h1 id="firmware-update">Firmware update</h1>
 <p><a href="https://github.com/DeepSea-Developments/DeepDeck.Ahuyama.fw/releases/tag/v0.7.0">DeepDeck 0.7.0 for Ahuyama</a> is available for the original ESP32 board. If you already have 0.7.0, go straight to the <a href="../qsg/">quick start guide</a>. The editor is built in.</p>
-<p><strong>Updating an older deck?</strong> <a href="https://github.com/DeepSea-Developments/DeepDeck.programmer/releases/tag/manager-v0.1.7">Manager 0.1.7 for Windows x64</a> checks the board and verifies the files it needs. The 0.7.0 firmware ZIP contains the application only. Do not use the classic installer, erase the board or write this package at address zero.</p>
+<p><strong>Already using a working deck?</strong> Keep your current firmware until the upgrade is verified for your version, settings and storage layout. You can <a href="../classic/">use the original editor</a> and <a href="../manager/#classic-layer">export classic layers</a> without updating.</p>
+<p>The 0.7.0 firmware ZIP contains the application only. Do not use the classic installer, erase the board or write this package at address zero.</p>
 <h2 id="upgrade-video">Watch the 0.6.1 to 0.7.0 update</h2>
-<p>This example uses <a href="../manager/">DeepDeck Manager for Windows</a> and a simulated Ahuyama with a single application slot. Transfers are shortened. <a href="#complete-version">Check compatibility</a> before trying it on your deck.</p>
+<p>This example uses <a href="../manager/">DeepDeck Manager for Windows</a> and a simulated Ahuyama with a single application slot. Transfers are shortened. <strong>Only try the USB update on a spare board with a known recovery path.</strong> <a href="#complete-version">Check compatibility first</a>.</p>
 <p><strong>To stay on 0.7.0, stop after importing your layers.</strong> The last chapter returns the entire deck to 0.6.1.</p>
 <figure class="dd-film">
   <video controls playsinline preload="none" width="1000" height="808" aria-label="Save classic layers, update to 0.7.0, import layers and optionally restore 0.6.1" poster="../assets/upgrade.png">
@@ -2161,7 +2162,8 @@
 <h2 id="check-firmware-update">Check your version</h2>
 <p>Hold both knobs. If available, choose <strong>Device → Device info</strong> and turn to <strong>System 3/3</strong>. On original releases, check the settings menu title. Record the exact version and board revision before comparing them with the <a href="https://github.com/DeepSea-Developments/DeepDeck.Ahuyama.fw/releases">public firmware releases</a>.</p>
 <h2 id="complete-version">Before updating</h2>
-<p>The <a href="https://github.com/DeepSea-Developments/DeepDeck.Ahuyama.fw/releases/tag/v0.7.0">0.7.0 release notes</a> report a successful upgrade from stock 0.6.1 on one single-slot board. Custom configurations and recovery after a power interruption still need testing. If you depend on your deck or can’t confirm your storage layout, <a href="../../Resources/support/">check with support</a> before writing.</p>
+<p>The <a href="https://github.com/DeepSea-Developments/DeepDeck.Ahuyama.fw/releases/tag/v0.7.0">0.7.0 release notes</a> report a successful upgrade from stock 0.6.1 on one single-slot board. The <a href="https://github.com/DeepSea-Developments/DeepDeck.programmer/blob/manager-v0.1.7/manager/README.md">Manager 0.1.7 compatibility table</a> also reports tests with existing v4 profiles on a single-slot board.</p>
+<p><strong>Wait if you have a custom classic layout or depend on this deck.</strong> Custom classic configurations and recovery after a power interruption remain unverified. If you’re unsure of your storage layout or how to recover the board, <a href="../../Resources/support/">contact support</a> before writing.</p>
 <ol>
 <li>Check the target release notes for your board and starting version. A newer version number alone doesn’t establish compatibility.</li>
 <li>Record the current layout and macros privately. If your editor offers <strong>Profile backup</strong>, <a href="../backups/">download a profile</a> and save any custom startup artwork separately.</li>
@@ -2170,6 +2172,7 @@
 <h3 id="programming-for-the-first-time">First installation</h3>
 <p>A blank board needs a complete image and a procedure for its storage layout. An application image alone cannot initialize a blank board. Avoid <strong>Erase</strong> and <strong>Erase and Program</strong> unless the specific recovery procedure requires them.</p>
 <h2 id="manager-usb">Manager USB update</h2>
+<p>Use a spare Ahuyama that already boots and has a known recovery path. <a href="#complete-version">Check the tested configurations</a> before proceeding. A successful device check cannot guarantee your settings will transfer.</p>
 <p><a href="../manager/">Download DeepDeck Manager</a> and extract the portable ZIP. Disconnect unrelated USB serial devices, close serial monitors and <a href="../qsg/">connect your deck with a USB-C data cable</a>.</p>
 <p><img alt="Manager USB update showing the latest release, Releases and Restore a backup" class="dd-still" src="../assets/manager-usb.png" /></p>
 <ol>
