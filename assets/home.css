@@ -104,9 +104,7 @@ output{display:block;text-align:center;margin-top:32px;font-weight:600;font-size
 .base{display:grid;grid-template-columns:2fr repeat(3,1fr);padding:66px 0;gap:20px}
 .base a,.base p{display:block;width:fit-content;font-size:15px;margin-top:12px;color:#d2e1ee}
 .base .logo{margin-top:0}
-.base button{font-size:15px;margin-top:12px;color:#d2e1ee}
-.base button:hover{color:var(--dd-ember)}
-.base a:hover{color:var(--dd-ember)}
+.base a:is(:hover,:focus-visible){color:var(--dd-ember);text-decoration:underline;text-underline-offset:.2em}
 @media(max-width:1100px){
 .wrap{width:91%}
 .actions{font-size:15px;gap:16px}
